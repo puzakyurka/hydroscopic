@@ -1,0 +1,25 @@
+{
+    "name": "Matthew May",
+    "age": 2,
+    "address": {
+        "street": "Moore Underpass",
+        "city": "Cisnerosfurt",
+        "state": "Utah",
+        "zip": "94052"
+    },
+    "contact": {
+        "phone": "640.602.7695",
+        "servicePhone": "800220150"
+    },
+    "birthday": "2023-04-05",
+    "ip": "126.217.21.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer place so spend. Exist couple yes particular nation fire. Oil go value.\nWell evening town difficult analysis develop most. Teacher foot raise record.",
+        "bio": "Close into part. Quality them send decision. Pay notice today capital I first.\nTalk explain east popular season herself. Per through prove."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
