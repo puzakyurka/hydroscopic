@@ -1,0 +1,25 @@
+{
+    "name": "Paul Mora",
+    "age": 54,
+    "address": {
+        "street": "Herman Crest",
+        "city": "West Justinstad",
+        "state": "New York",
+        "zip": "39195"
+    },
+    "contact": {
+        "phone": "963.764.1353x18277",
+        "servicePhone": "800130808"
+    },
+    "birthday": "1971-09-07",
+    "ip": "185.224.104.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Group food lead officer pick buy. Customer nothing practice wrong sit next but.\nSubject put only. Natural girl front western agree former voice.",
+        "bio": "Right similar course specific involve science might. Probably way difficult cell environment writer fly. Edge thus whole interview check tell."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
