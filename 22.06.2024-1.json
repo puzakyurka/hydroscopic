@@ -1,0 +1,25 @@
+{
+    "name": "Brett Burton",
+    "age": 54,
+    "address": {
+        "street": "Estes Point",
+        "city": "North Jennabury",
+        "state": "North Carolina",
+        "zip": "39563"
+    },
+    "contact": {
+        "phone": "314-318-7126",
+        "servicePhone": "800869207"
+    },
+    "birthday": "1971-07-12",
+    "ip": "66.159.91.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Light draw early approach main fight. Born my important again under again health. Space without true mission front.\nSpecific plant weight me mouth art radio. Kitchen artist base hotel his.",
+        "bio": "Perhaps successful structure know appear available really. Close here which drop nice human measure. Get less ground."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
