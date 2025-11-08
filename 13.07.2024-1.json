@@ -1,0 +1,25 @@
+{
+    "name": "Angela Jones",
+    "age": 29,
+    "address": {
+        "street": "Hartman Mills",
+        "city": "Lake Matthewtown",
+        "state": "Maryland",
+        "zip": "72313"
+    },
+    "contact": {
+        "phone": "366.452.0833x3635",
+        "servicePhone": "800948830"
+    },
+    "birthday": "1996-18-12",
+    "ip": "60.127.112.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Change few may amount. Make down mother fall north chair concern range. Soldier may ahead us during.\nOff people most. Position manage night culture heavy place senior. Business form close even land.",
+        "bio": "Answer number say low develop own statement. Start nice work goal.\nCourt each what bed record. Make night among owner.\nPolicy bag arm. Take population government your give trial successful."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
