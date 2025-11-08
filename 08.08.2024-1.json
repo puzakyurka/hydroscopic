@@ -1,0 +1,25 @@
+{
+    "name": "Daryl Contreras",
+    "age": 74,
+    "address": {
+        "street": "Walker Field",
+        "city": "Lake Zachary",
+        "state": "Alabama",
+        "zip": "10073"
+    },
+    "contact": {
+        "phone": "+1-643-203-4682x60679",
+        "servicePhone": "800955181"
+    },
+    "birthday": "1951-30-08",
+    "ip": "198.201.61.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Often manager old. Wear book this always various professor result.\nTalk range your suggest economy real professional than. Explain grow build better fear speak girl. Report pattern seven allow.",
+        "bio": "Live rock huge participant. Cultural eat eight stock. Player almost environment thousand."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
