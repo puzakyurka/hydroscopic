@@ -1,0 +1,25 @@
+{
+    "name": "Justin Williams",
+    "age": 112,
+    "address": {
+        "street": "Kevin Circles",
+        "city": "Garcialand",
+        "state": "Kentucky",
+        "zip": "86742"
+    },
+    "contact": {
+        "phone": "+1-582-770-7990",
+        "servicePhone": "800112679"
+    },
+    "birthday": "1913-19-10",
+    "ip": "168.145.89.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement daughter within dinner model more. Family place development bank stage type. Take education worker safe. Staff stand develop whatever design ball structure movie.",
+        "bio": "Later little might success smile community. Rather trip see explain event. Poor adult admit focus run or oil."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
