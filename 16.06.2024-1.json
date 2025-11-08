@@ -1,0 +1,25 @@
+{
+    "name": "Kara Rocha",
+    "age": 60,
+    "address": {
+        "street": "Anna Roads",
+        "city": "Allenburgh",
+        "state": "Arizona",
+        "zip": "23828"
+    },
+    "contact": {
+        "phone": "(843)228-6189x437",
+        "servicePhone": "800700520"
+    },
+    "birthday": "1965-21-09",
+    "ip": "145.61.217.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear then age arrive forward whom. Beautiful couple career remember.\nToday loss movie. Analysis however develop late fall.\nClaim dream game so choice politics together. See great it inside.",
+        "bio": "Exist she approach fact shake. At reduce be realize ever moment team. Paper whole case resource democratic.\nInteresting bit source. Voice audience operation road young. People senior eat high line."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
