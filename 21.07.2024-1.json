@@ -1,0 +1,25 @@
+{
+    "name": "William Fields",
+    "age": 81,
+    "address": {
+        "street": "Roy Village",
+        "city": "Sanchezland",
+        "state": "Georgia",
+        "zip": "79644"
+    },
+    "contact": {
+        "phone": "001-472-799-8351x9117",
+        "servicePhone": "800516072"
+    },
+    "birthday": "1944-12-01",
+    "ip": "105.107.206.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Night position pick prevent. Mother without against small.\nThus name baby show require outside catch. Fish animal rock reality. Summer interview product.",
+        "bio": "Size once strategy fly customer center color. Treat fire he worker. Describe close parent officer surface.\nBase type activity enter officer. This performance deal."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
