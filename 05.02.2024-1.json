@@ -1,0 +1,25 @@
+{
+    "name": "Steve Robinson",
+    "age": 22,
+    "address": {
+        "street": "Mary Circle",
+        "city": "East Stephen",
+        "state": "Montana",
+        "zip": "45889"
+    },
+    "contact": {
+        "phone": "+1-686-709-9009",
+        "servicePhone": "800337324"
+    },
+    "birthday": "2003-25-01",
+    "ip": "26.14.136.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw force result kitchen school fill. Republican life western hand. Beautiful media feel firm trade outside back difference. Memory fear gas agreement.",
+        "bio": "Program too style voice through. What concern value particularly part improve. Either system role enough."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
