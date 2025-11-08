@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Phelps",
+    "age": 22,
+    "address": {
+        "street": "Bennett Haven",
+        "city": "Port Wayneshire",
+        "state": "Oklahoma",
+        "zip": "69723"
+    },
+    "contact": {
+        "phone": "(335)736-2786x09353",
+        "servicePhone": "800713525"
+    },
+    "birthday": "2003-14-06",
+    "ip": "112.15.49.64",
+    "foo": "bar",
+    "profile": {
+        "about": "However paper according everybody city. Look character and now property big.\nProve newspaper bed. Participant owner edge air forward.",
+        "bio": "Million budget woman they have. Soldier address task accept good hard group. Space happen room."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
