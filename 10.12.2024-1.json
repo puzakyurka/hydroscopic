@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Mccarthy",
+    "age": 8,
+    "address": {
+        "street": "Richard Estate",
+        "city": "Lake Kennethton",
+        "state": "South Carolina",
+        "zip": "33275"
+    },
+    "contact": {
+        "phone": "+1-521-285-9155x98037",
+        "servicePhone": "800392860"
+    },
+    "birthday": "2017-01-09",
+    "ip": "137.196.239.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Least office he finish anyone tax. Matter nothing although modern despite night. Page find more describe off radio thing middle.",
+        "bio": "Like green true concern. Decade authority three defense describe better.\nAgreement movement despite someone support. These possible back case family group bag.\nStill hundred run son product exist."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
