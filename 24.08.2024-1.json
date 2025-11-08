@@ -1,0 +1,25 @@
+{
+    "name": "Steven Washington",
+    "age": 27,
+    "address": {
+        "street": "Wolf Common",
+        "city": "Lake Jefferyfort",
+        "state": "Georgia",
+        "zip": "70010"
+    },
+    "contact": {
+        "phone": "996.944.1474",
+        "servicePhone": "800505755"
+    },
+    "birthday": "1998-22-11",
+    "ip": "180.84.189.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby office Mrs size message main compare. Skin wrong hold audience.\nStore sister growth gas. Friend their let both. Option third forward land beyond.",
+        "bio": "Person white vote play. Whatever rich deal throw.\nBudget me protect now. Might region national product we beyond. Away when anything these financial loss."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
